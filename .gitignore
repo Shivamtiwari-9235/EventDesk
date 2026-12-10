@@ -1,0 +1,54 @@
+# Dependencies
+/node_modules/
+/.pnp
+.pnp.*
+
+# Next.js generated output
+/.next/
+/out/
+/next-env.d.ts
+
+# Build and tooling output
+/build/
+/dist/
+/.turbo/
+/.vercel/
+/.cache/
+/.eslintcache
+*.tsbuildinfo
+
+# Environment files (keep safe examples)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test output
+/coverage/
+/.nyc_output/
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Supabase local development state
+/supabase/.branches/
+/supabase/.temp/
+
+# Editor and operating-system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.history/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.pem

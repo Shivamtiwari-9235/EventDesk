@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    background-color: #FAF7F2;
+    color: #1B1A17;
+  }
+  body {
+    background-image:
+      radial-gradient(rgba(27, 26, 23, 0.03) 1px, transparent 0),
+      linear-gradient(rgba(27, 26, 23, 0.018) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(27, 26, 23, 0.018) 1px, transparent 1px);
+    background-size: 18px 18px, 48px 48px, 48px 48px;
+    background-attachment: fixed;
+  }
+  :focus-visible {
+    outline: 2px solid #D9532B;
+    outline-offset: 2px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes drawer-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.ticket-perforation {
+  background-image: linear-gradient(to right, #B8B0A2 50%, transparent 50%);
+  background-position: top;
+  background-size: 10px 1px;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
